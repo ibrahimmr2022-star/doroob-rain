@@ -1,38 +1,22 @@
-13 1798452600 1798459800
-https://www.rainviewer.com/radars/saudi-arabia.html 200 65195
-https://www.rainviewer.com/api.html 200 37352
-https://user.eumetsat.int/resources/user-guides/eumet-view-user-guide 200 7466
-200 309827
-[]
-SAQAS 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx</center>
-</body>
-</html>
-
-SAHAI 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx</center>
-</body>
-</html>
-
-SARIY 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx</center>
-</body>
-</html>
-
-SADAW 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx</center>
-</body>
-</html>
-
+200 9974
+ رادار المطر متحرك جاري التحميل.. 1 ساعة 2 ساعة 3 ساعات 6 ساعات 12 ساعة 24 ساعة يومان 3 أيام رذاذ أمطار خفيفة أمطار متوسطة أمطار غزيرة برد خفيف برد كثيف 10 15 20 25 30 35 40 45 50 54 58 62 66 
+--- links
+export_local.js?21
+functions4.js?36
+https://securepubads.g.doubleclick.net/tag/js/gpt.js
+maplibre/maplibre-gl.css
+maplibre/maplibre-gl.js
+o?new
+styles2.css?20
+u;document.getElementsByTagName(
+--- scripts
+ window.googletag = window.googletag || { cmd: [] }; googletag.cmd.push(function () { var mapping = googletag.sizeMapping() .addSize([970, 0], [[970, 90], [728, 90], [468, 60], [320, 50], [300, 100], [234, 60]]) .addSize([728, 0], [[728, 90], [468, 60], [320, 50], [300, 100], [234, 60]]) .addSize([468, 0], [[468, 60], [320, 50], [300, 100], [234, 60]]) .addSize([320, 0], [[320, 50], [300, 100], [234, 60]]) .addSize([0, 0], [[320, 50], [300, 100], [234, 60]]) .build(); googletag.defineSlot('/21841097903/ad', [[970, 90], [728, 90], [468, 60], [320, 50], [300, 100], [234, 60]], 'div-gpt-ad-1565843300729-0') .defineSizeMapping(mapping) .addService(googletag.pubads()); googletag.pubads().enableSingleRequest(); googletag.pubads().collapseEmptyDivs(); googletag.enableServices(); }); 
+-----
+function showloader(h) { 0 == h ? document.getElementById("loader").style.display = "none" : document.getElementById("loader").style.display = "block" }
+-----
+ var savedpro = ("; " + document.cookie).split("; savedpro=").pop().split(";")[0]; if (savedpro.length <= 3) { googletag.cmd.push(function () { googletag.display('div-gpt-ad-1565843300729-0'); }); setInterval(function () { googletag.pubads().refresh(null, { changeCorrelator: false }); }, 120000); } else { document.getElementById('div-gpt-ad-1565843300729-0').style.display = 'none'; } 
+-----
+ token = "&\u0074\u006F\u006B\u0065\u006E\u003D\u0031\u0037\u0039\u0038\u0034\u0031\u0036\u0030\u0030\u0030\u0026\u0073\u0069\u0067\u003D\u0034\u0035\u0033\u0037\u0062\u0037\u0066\u0034\u0035\u0061\u0035\u0033\u0032\u0033\u0039\u0034\u0032\u0031\u0063\u0033\u0062\u0032\u0037\u0033\u0031\u0034\u0061\u0063\u0062\u0036\u0036\u0063"; updateAt = 1798502400000; 
+-----
+(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a71086063e00ad1d',t:'MTc5ODQ2MDQ3Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a71086063e00ad1d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();
+-----
