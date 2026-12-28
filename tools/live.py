@@ -1,8 +1,8 @@
-import requests
-j=requests.get('https://api.rainviewer.com/public/weather-maps.json',timeout=60).json(); h=j['host']; p=j['radar']['past']; print(len(p),p[0]['time'],p[-1]['time'])
-for u in ('https://www.rainviewer.com/radars/saudi-arabia.html','https://www.rainviewer.com/api.html','https://user.eumetsat.int/resources/user-guides/eumet-view-user-guide'):
-    r=requests.get(u,timeout=60,headers={'User-Agent':'Mozilla/5.0'}); print(u,r.status_code,len(r.text)); 
-import re
-t=requests.get('https://data.rainviewer.com/images/',timeout=60); print(t.status_code,len(t.text)); print(sorted(set(re.findall(r'\bSA[A-Z]{3}\b',t.text)))[:40])
-for s in ('SAQAS','SAHAI','SARIY','SADAW'):
-    r=requests.get(f'https://data.rainviewer.com/images/{s}/0_products.json',timeout=60); print(s,r.status_code,r.text[:300])
+import requests,re
+U='https://www.yanbuweather.com/pages/RainRadar/'
+r=requests.get(U,timeout=60,headers={'User-Agent':'Mozilla/5.0'}); t=r.text; print(r.status_code,len(t))
+print(re.sub(r'\s+',' ',re.sub(r'<(script|style)[\s\S]*?</\1>|<[^>]+>',' ',t))[:2500])
+print('--- links'); 
+for m in sorted(set(re.findall(r'(?:src|href|url|data-src)\s*[=:(]\s*["\']?([^"\'\s)>]+)',t))): print(m[:200])
+print('--- scripts')
+for s in re.findall(r'<script(?![^>]*src)[^>]*>([\s\S]*?)</script>',t): print(s[:2500]); print('-----')
