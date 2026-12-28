@@ -57,7 +57,14 @@ def stations(days):
 
 def forecast(days):
     import eccodes
-    B = 'https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com/'
+    def get(path, **k):                                 # the same files in three places
+        err = None
+        for n in range(6):
+            B = ('https://storage.googleapis.com/ecmwf-open-data/', 'https://data.ecmwf.int/forecasts/', 'https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com/')[n % 3]
+            try:
+                q = requests.get(B + path, timeout=90, **k); q.raise_for_status(); return q
+            except Exception as e: err = e; time.sleep(.5 + n)
+        raise err
     for back in range(0, 30, 6):
         r = (now - dt.timedelta(hours=back + 6)); r = r.replace(hour=r.hour // 6 * 6, minute=0, second=0, microsecond=0); acc = {}
         try:
@@ -65,11 +72,9 @@ def forecast(days):
             for e in ends:
                 h = int((e - r).total_seconds() // 3600)
                 if h <= 0: acc[e] = 0; continue
-                u = f'{B}{r:%Y%m%d}/{r:%H}z/ifs/0p25/{"oper" if r.hour % 12 == 0 else "scda"}/{r:%Y%m%d%H}0000-{h}h-{"oper" if r.hour % 12 == 0 else "scda"}-fc'
-                q = requests.get(u + '.index', timeout=60)
-                if not q.ok: u = u.replace('scda', 'oper'); q = requests.get(u + '.index', timeout=60)
-                q.raise_for_status(); x = next(json.loads(l) for l in q.text.splitlines() if '"param": "tp"' in l)
-                m = requests.get(u + '.grib2', headers={'Range': f'bytes={x["_offset"]}-{x["_offset"] + x["_length"] - 1}'}, timeout=120); m.raise_for_status()
+                u = f'{r:%Y%m%d}/{r:%H}z/ifs/0p25/oper/{r:%Y%m%d%H}0000-{h}h-oper-fc'
+                q = get(u + '.index'); x = next(json.loads(l) for l in q.text.splitlines() if '"param": "tp"' in l)
+                m = get(u + '.grib2', headers={'Range': f'bytes={x["_offset"]}-{x["_offset"] + x["_length"] - 1}'})
                 g = eccodes.codes_new_from_message(m.content); v = eccodes.codes_get_values(g).reshape(eccodes.codes_get(g, 'Nj'), eccodes.codes_get(g, 'Ni')) * 1000; la0 = eccodes.codes_get(g, 'latitudeOfFirstGridPointInDegrees'); lo0 = eccodes.codes_get(g, 'longitudeOfFirstGridPointInDegrees'); eccodes.codes_release(g)
                 j = [round((la0 - (S + .25 * n)) * 4) for n in range(77)]; i = [round(((W + .25 * n - lo0) % 360) * 4) for n in range(113)]; acc[e] = v[np.ix_(j, i)]
             print('forecast', r); return f'{r:%Y-%m-%dT%H:00Z}', [np.maximum(0, acc[b] - acc[a]) for a, b in zip(ends, ends[1:])]
