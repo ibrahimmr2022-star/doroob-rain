@@ -1,0 +1,21 @@
+name: lab
+on:
+  push:
+    branches: [lab]
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q numpy requests pillow 'zarr>=3' gcsfs
+      - run: mkdir -p /tmp/res && bash tools/run.sh > /tmp/res/log.txt 2>&1 || true
+      - run: |
+          rm -rf /tmp/o && git clone -q --depth 1 -b out https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} /tmp/o
+          cd /tmp/o && git config user.name rain-bot && git config user.email rain-bot@users.noreply.github.com
+          git rm -rq --ignore-unmatch test probe && mkdir -p test && cp -r /tmp/res/. test/ && echo "${{ github.sha }}" > test/sha
+          git add -A && git commit -qm "lab" && git push -q origin out
