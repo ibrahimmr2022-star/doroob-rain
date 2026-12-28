@@ -1,40 +1,44 @@
-
-Running kernel seems to be up-to-date.
-
-Restarting services...
-
-Service restarts being deferred:
- systemctl restart hosted-compute-agent.service
-
-No containers need to be restarted.
-
-No user sessions are running outdated binaries.
-
-No VM guests are running outdated hypervisor (qemu) binaries on this host.
-functions4.js?36 133575
-hosts ['https://a.tile.opentopomap.org/', 'https://photon.komoot.io/api/', 'https://www.yanbuweather.com/pages/RainRadar/athagafy_tiles/', 'https://www.yanbuweather.com/pages/RainRadar/gcs_tiles/img/', 'https://www.yanbuweather.com/pages/RainRadar/mapy.cz_tiles/img/', 'https://www.yanbuweather.com/pages/RainRadar/opentopomap_tiles/img/', 'https://www.yanbuweather.com/pages/RainRadar/water_tiles/img/', 'https://www.yanbuweather.com/pages/RainRadar/windy_tiles/img/']
-export_local.js?21 85790
-hosts []
-blob:https://www.yanbuweather.com
-https://3ba4110e9b70af57d2e651f6bfc70352.safeframe.googlesyndication.com/safeframe/1-0-46/html
-https://cm.g.doubleclick.net
-https://ep1.adtrafficquality.google/getconfig
-https://ep1.adtrafficquality.google/pagead
-https://ep2.adtrafficquality.google
-https://ep2.adtrafficquality.google/sodar
-https://ep2.adtrafficquality.google/sodar/sodar2/257
-https://pagead2.googlesyndication.com/bg
-https://pagead2.googlesyndication.com/pagead
-https://securepubads.g.doubleclick.net/gampad
-https://securepubads.g.doubleclick.net/pagead
-https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612100101
-https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101
-https://securepubads.g.doubleclick.net/tag/js
-https://www.google.com/recaptcha/api2
-https://www.yanbuweather.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.43184934414226217:17984
-https://www.yanbuweather.com/cdn-cgi/challenge-platform/h/g/scripts/jsd/17ee31ac63b7
-https://www.yanbuweather.com/cdn-cgi/challenge-platform/scripts/jsd
-https://www.yanbuweather.com/pages/RainRadar
-https://www.yanbuweather.com/pages/RainRadar/maplibre
-https://www.yanbuweather.com/pages/RainRadar/windy_tiles/img
-https://www.yanbuweather.com/pages/RainRadar/xhrv2
+200 image/png 5623
+200 {"Legend": [{
+  "layerName": "h63",
+  "title": "Precipitation rate at ground by GEO/IR supported by LEO/MW - MSG - Indian Ocean",
+  "rules": [{"symbolizers": [{"Raster": {"opacity": "1.0"}}]}]
+}]}
+200 202054
+https://www.rainviewer.com/files/rainviewer_api_colors_table.csv 200 24228
+dBZ / RGBA,Black and White,Original,Universal Blue,Titan,The Weather Channel (TWC),Meteored,NEXRAD Level III,Rainbow @ Selex SI,Dark Sky
+-32,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000
+-31,#010101ff,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000
+-30,#020202ff,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000
+-29,#030303ff,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000
+-28,#040404ff,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000
+-27,#050505ff,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000
+-26,#060606ff,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000
+-25,#070707ff,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000
+-24,#080808ff,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000
+-23,#090909ff,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000
+-22,#0a0a0aff,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000
+-21,#0b0b0bff,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000
+-20,#0c0c0cff,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000
+-19,#0d0d0dff,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000,#00000000
+-18,#0e0e0eff,#00000000,#0000000
+https://www.rainviewer.com/api/color-schemes.html 200 61368
+[]
+512 19 13 200 2214
+cov 200 8833 (512, 512)
+256 19 13 200 901
+cov 200 3367 (256, 256)
+512 20 12 200 1096
+cov 200 3948 (512, 512)
+256 20 12 200 334
+cov 200 1568 (256, 256)
+512 20 13 200 10776
+cov 200 10045 (512, 512)
+256 20 13 200 3516
+cov 200 3889 (256, 256)
+20261228 00z ['20261228/00z/ifs/0p25/', '20261228/00z/ifs/0p25/enfo/', '20261228/00z/ifs/0p25/oper/', '20261228/00z/ifs/0p25/waef/', '20261228/00z/ifs/0p25/wave/']
+20261228 06z ['20261228/06z/ifs/0p25/', '20261228/06z/ifs/0p25/enfo/', '20261228/06z/ifs/0p25/oper/', '20261228/06z/ifs/0p25/wave/']
+20261227 12z ['20261227/12z/ifs/0p25/', '20261227/12z/ifs/0p25/enfo/', '20261227/12z/ifs/0p25/oper/', '20261227/12z/ifs/0p25/waef/', '20261227/12z/ifs/0p25/wave/']
+20261227 18z ['20261227/18z/ifs/0p25/', '20261227/18z/ifs/0p25/enfo/', '20261227/18z/ifs/0p25/oper/', '20261227/18z/ifs/0p25/waef/', '20261227/18z/ifs/0p25/wave/']
+200 ['{"domain": "g", "date": "20261228", "time": "0000", "expver": "0001", "class": "od", "type": "fc", "stream": "oper", "levtype": "sfc", "step": "24", "param": "tp", "_offset": 15181848, "_length": 378803}']
+200 ['{"domain": "g", "date": "20261228", "time": "0000", "expver": "0001", "class": "od", "type": "fc", "stream": "oper", "levtype": "sfc", "step": "24", "param": "tp", "_offset": 15181848, "_length": 378803}']
