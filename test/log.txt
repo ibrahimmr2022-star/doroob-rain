@@ -1,35 +1,38 @@
-now 2026-12-28 12:14:39.528943+00:00
-osmgray:light | ['Light gray base map'] | [] []
-default-style-osmgray:light | ['osmgray:light style'] | [] []
-osmgray:light_labels | ['Dark gray map labels overlay'] | [] []
-default-style-osmgray:light_labels | ['osmgray:light_labels style'] | [] []
-mtg_fd:h40b | ['Blended FCI / LEO MW precipitation - MTG - 0 degree'] | ['2026-07-23T00:00:00.000Z/2026-12-28T11:50:00.000Z/PT10M ... 2026-07-23T00:00:00.000Z/2026-12-28T11:50:00.000Z/PT10M'] [' default="2026-12-28T11:50:00Z" units="ISO8601" nearestValue="1"']
-mtg_fd:mtg_h40b_default | ['mtg_h40b_default'] | [] []
-msg_fes:h60b | ['Blended SEVIRI / LEO MW precipitation and morphologic information - MSG - 0 degree'] | ['2022-12-09T00:45:00.000Z/2026-12-28T11:45:00.000Z/PT15M ... 2022-12-09T00:45:00.000Z/2026-12-28T11:45:00.000Z/PT15M'] [' default="2026-12-28T11:45:00Z" units="ISO8601" nearestValue="1"']
-msg_h60b_h63 | ['RGB with custom legend for msg_h60b'] | [] []
-msg_iodc:h63 | ['Precipitation rate at ground by GEO/IR supported by LEO/MW - MSG - Indian Ocean'] | ['2022-12-09T08:00:00.000Z/2026-12-28T11:45:00.000Z/PT15M ... 2022-12-09T08:00:00.000Z/2026-12-28T11:45:00.000Z/PT15M'] [' default="2026-12-28T11:45:00Z" units="ISO8601" nearestValue="1"']
-msg_h60b_h63 | ['RGB with custom legend for msg_h60b'] | [] []
-mtg_fd:li_afa | ['LI Accumulated Flash Area - MTG-I - 0 degree'] | ['2025-05-30T15:00:00.000Z/2026-12-28T12:00:00.000Z/PT5M ... 2025-05-30T15:00:00.000Z/2026-12-28T12:00:00.000Z/PT5M'] [' default="2026-12-28T12:00:00Z" units="ISO8601" nearestValue="1"']
-mtg_li_afa | ['Raster style with custom legend for MTG LI AFA.'] | [] []
-msg_fes:rdt | ['Rapidly Developing Thunderstorms - MSG - 0 degree'] | ['2023-03-07T11:15:00.000Z/2026-12-28T11:45:00.000Z/PT15M ... 2023-03-07T11:15:00.000Z/2026-12-28T11:45:00.000Z/PT15M'] [' default="2026-12-28T11:45:00Z" units="ISO8601" nearestValue="1"']
-msg_fes:rdt_red | ['Polygons and vectors'] | [] []
-msg_fes:rdt_white | ['Polygons and vectors'] | [] []
-msg_fes:rdt_black | ['Polygons and vectors'] | [] []
-msg_fes:rgb_convection | ['Convection RGB - MSG - 0 degree'] | ['2020-09-01T00:00:00.000Z/2026-12-28T11:45:00.000Z/PT15M ... 2020-09-01T00:00:00.000Z/2026-12-28T11:45:00.000Z/PT15M'] [' default="2026-12-28T11:45:00Z" units="ISO8601" nearestValue="1"']
-msg_iodc:rgb_convection | ['Convection RGB - MSG - Indian Ocean'] | ['2020-08-01T00:00:00.000Z/2026-12-28T11:45:00.000Z/PT15M ... 2020-08-01T00:00:00.000Z/2026-12-28T11:45:00.000Z/PT15M'] [' default="2026-12-28T11:45:00Z" units="ISO8601" nearestValue="1"']
-mtg_fd:rgb_dust | ['Dust RGB - MTG-I - 0 degree'] | ['2024-10-22T00:40:00.000Z/2026-12-28T11:50:00.000Z/PT10M ... 2024-10-22T00:40:00.000Z/2026-12-28T11:50:00.000Z/PT10M'] [' default="2026-12-28T11:50:00Z" units="ISO8601" nearestValue="1"']
-msg_fes:rgb_dust | ['Dust RGB - MSG - 0 degree'] | ['2020-09-01T00:00:00.000Z/2026-12-28T11:30:00.000Z/PT15M ... 2020-09-01T00:00:00.000Z/2026-12-28T11:30:00.000Z/PT15M'] [' default="2026-12-28T11:30:00Z" units="ISO8601" nearestValue="1"']
-msg_iodc:rgb_dust | ['Dust RGB - MSG - Indian Ocean'] | ['2020-08-01T00:00:00.000Z/2026-12-28T11:45:00.000Z/PT15M ... 2020-08-01T00:00:00.000Z/2026-12-28T11:45:00.000Z/PT15M'] [' default="2026-12-28T11:45:00Z" units="ISO8601" nearestValue="1"']
-mumi:wideareacoverage_rgb_dust | ['Geo Ring Dust RGB - Multimission'] | ['2021-06-03T18:00:00.000Z/2026-12-28T09:00:00.000Z/PT3H ... 2021-06-03T18:00:00.000Z/2026-12-28T09:00:00.000Z/PT3H'] [' default="2026-12-28T09:00:00Z" units="ISO8601" nearestValue="1"']
-mtg_fd:h40b None 200 image/png 21810 
-mtg_fd:h40b 2026-12-01T09:00:00Z 502 None 0 
-mtg_fd:h40b 2026-11-10T12:00:00Z 200 image/png 135291 
-msg_iodc:h63 None 200 image/png 31333 
-msg_iodc:h63 2026-12-01T09:00:00Z 200 image/png 155363 
-msg_iodc:h63 2026-11-10T12:00:00Z 200 image/png 210808 
-rainviewer 200 {"version":"2.0","generated":1798459826,"host":"https://tilecache.rainviewer.com","radar":{"past":[{"time":1798452600,"path":"/v2/radar/6730d900037f"},{"time":1798453200,"path":"/v2/radar/7560606b34ad"},{"time":1798453800,"path":"/v2/radar/4e3c97ffbae5"},{"time":1798454400,"path":"/v2/radar/55cc7681456d"},{"time":1798455000,"path":"/v2/radar/070975fb60bc"},{"time":1798455600,"path":"/v2/radar/925f3f53978f"},{"time":1798456200,"path":"/v2/radar/c517a022feae"},{"time":1798456800,"path":"/v2/radar/58f4a2e8d1bc"},{"time":1798457400,"path":"/v2/radar/15db90e19177"},{"time":1798458000,"path":"/v2/radar/47cdc7727d8b"},{"time":1798458600,"path":"/v2/radar/ab81df2ae1ec"},{"time":1798459200,"path":"/v
-2026-12-28 12:10:00+00:00
-cov 19 13 200 3367
-cov 20 13 200 3889
-cov 19 14 200 2559
-cov 20 14 200 2933
+13 1798452600 1798459800
+https://www.rainviewer.com/radars/saudi-arabia.html 200 65195
+https://www.rainviewer.com/api.html 200 37352
+https://user.eumetsat.int/resources/user-guides/eumet-view-user-guide 200 7466
+200 309827
+[]
+SAQAS 404 <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+SAHAI 404 <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+SARIY 404 <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+SADAW 404 <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
