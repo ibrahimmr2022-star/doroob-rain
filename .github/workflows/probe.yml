@@ -1,0 +1,21 @@
+name: probe
+on:
+  push:
+    paths: ['tools/probe.sh', '.github/workflows/probe.yml']
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash tools/probe.sh > /tmp/probe.txt 2>&1 || true
+      - name: save
+        run: |
+          git config user.name rain-bot
+          git config user.email rain-bot@users.noreply.github.com
+          git fetch origin out || true
+          git switch out 2>/dev/null || git switch --orphan out
+          mkdir -p probe && cp /tmp/probe.txt probe/probe.txt
+          git add probe && git commit -qm "probe" && git push origin out
