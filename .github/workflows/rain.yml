@@ -8,10 +8,10 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: rain
 jobs:
   rain:
     runs-on: ubuntu-latest
+    concurrency: rain
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
@@ -30,3 +30,27 @@ jobs:
           git init -q -b data && git config user.name rain-bot && git config user.email rain-bot@users.noreply.github.com
           git add -A && git commit -qm "rain $(date -u +%FT%RZ)"
           git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} data
+  # GitHub starts few of the scheduled runs above, so every run also starts the one after it.
+  # The pause is the wait timer of the environment "wait" (no runner is held meanwhile).
+  # Only the newest run goes on, and never sooner than 15 minutes, so runs cannot pile up.
+  next:
+    needs: rain
+    if: always()
+    runs-on: ubuntu-latest
+    environment: {name: wait, deployment: false}
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R: repos/${{ github.repository }}/actions
+    steps:
+      - run: |
+          start=$(gh api $R/runs/${{ github.run_id }} --jq .run_started_at)
+          newest=$(gh api "$R/workflows/rain.yml/runs?per_page=1" --jq '.workflow_runs[0].id')
+          age=$(( $(date +%s) - $(date -d "$start" +%s) ))
+          echo "run ${{ github.run_id }}, newest $newest, age ${age}s"
+          [ "$newest" = "${{ github.run_id }}" ] || { echo "a newer run goes on"; exit 0; }
+          [ $age -ge 900 ] || { echo "::warning::no wait timer on the environment 'wait'; stopping here"; exit 0; }
+          gh api -X PUT $R/workflows/rain.yml/enable || true
+          gh api -X POST $R/workflows/rain.yml/dispatches -f ref=main
